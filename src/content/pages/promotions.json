@@ -1,0 +1,151 @@
+{
+  "hero": {
+    "eyebrow": "Exclusive Offers",
+    "title": "Promotions & Bonuses",
+    "subtitle": "From welcome bonuses to VIP rewards — GoldBet players always have something to look forward to."
+  },
+  "welcome": {
+    "badge": "New Players",
+    "title": "Welcome Bonus",
+    "headline": "100% up to $1,000 + 200 Free Spins",
+    "description": "Make your first deposit and we'll match it 100% up to $1,000. Plus, get 200 free spins on our top slot games. Your bankroll, doubled from day one.",
+    "steps": [
+      {
+        "id": "w1",
+        "step": "1",
+        "label": "Register",
+        "detail": "Create your free GoldBet account"
+      },
+      {
+        "id": "w2",
+        "step": "2",
+        "label": "Deposit",
+        "detail": "Fund your account via Cash App or USDT"
+      },
+      {
+        "id": "w3",
+        "step": "3",
+        "label": "Play",
+        "detail": "Bonus credited instantly — start playing"
+      }
+    ],
+    "terms": "Min. deposit $20. 30x wagering requirement on bonus funds. Free spins valid on selected slots. T&Cs apply.",
+    "cta": "Claim Welcome Bonus"
+  },
+  "promotions": [
+    {
+      "id": "p1",
+      "badge": "Weekly",
+      "title": "Reload Bonus",
+      "description": "Every Monday, get a 50% reload bonus up to $500 on your first deposit of the week. Keep the momentum going.",
+      "highlight": "50% up to $500",
+      "terms": "Min. deposit $50. 25x wagering. Valid Mondays only."
+    },
+    {
+      "id": "p2",
+      "badge": "Daily",
+      "title": "Free Spins Friday",
+      "description": "Deposit $30 or more every Friday and receive 50 free spins on our featured slot of the week.",
+      "highlight": "50 Free Spins",
+      "terms": "Min. deposit $30. Spins credited within 24 hours. 20x wagering on winnings."
+    },
+    {
+      "id": "p3",
+      "badge": "Ongoing",
+      "title": "Refer a Friend",
+      "description": "Invite friends to GoldBet and earn $50 in bonus credits for every friend who signs up and makes their first deposit.",
+      "highlight": "$50 per referral",
+      "terms": "Referred player must deposit min. $20. Bonus credited after first deposit clears."
+    },
+    {
+      "id": "p4",
+      "badge": "Live",
+      "title": "Live Casino Cashback",
+      "description": "Play live dealer games and earn 10% cashback on net losses every week, up to $300. Paid every Monday.",
+      "highlight": "10% cashback",
+      "terms": "Applies to live dealer games only. Max cashback $300/week. No wagering on cashback."
+    },
+    {
+      "id": "p5",
+      "badge": "Jackpot",
+      "title": "Daily Jackpot Races",
+      "description": "Compete in daily slot tournaments. Top 10 players on the leaderboard share a $5,000 prize pool every 24 hours.",
+      "highlight": "$5,000 prize pool",
+      "terms": "Leaderboard resets at midnight EST. Min. bet $1 per spin to qualify."
+    },
+    {
+      "id": "p6",
+      "badge": "VIP",
+      "title": "High Roller Bonus",
+      "description": "Deposit $1,000 or more in a single transaction and receive a 25% bonus up to $2,500, reserved for serious players.",
+      "highlight": "25% up to $2,500",
+      "terms": "Min. single deposit $1,000. 20x wagering. Contact VIP support to claim."
+    }
+  ],
+  "vip": {
+    "heading": "VIP Rewards Program",
+    "subheading": "The more you play, the more you earn. GoldBet's VIP tiers unlock exclusive perks, higher limits, and dedicated support.",
+    "tiers": [
+      {
+        "id": "v1",
+        "name": "Bronze",
+        "requirement": "0 – 9,999 pts",
+        "perks": [
+          "5% weekly cashback",
+          "Standard support",
+          "Access to all promotions"
+        ]
+      },
+      {
+        "id": "v2",
+        "name": "Silver",
+        "requirement": "10,000 – 49,999 pts",
+        "perks": [
+          "7% weekly cashback",
+          "Priority support",
+          "Monthly reload bonus",
+          "Birthday bonus"
+        ]
+      },
+      {
+        "id": "v3",
+        "name": "Gold",
+        "requirement": "50,000 – 199,999 pts",
+        "perks": [
+          "10% weekly cashback",
+          "Dedicated account manager",
+          "Higher withdrawal limits",
+          "Exclusive tournaments"
+        ]
+      },
+      {
+        "id": "v4",
+        "name": "Platinum",
+        "requirement": "200,000 – 999,999 pts",
+        "perks": [
+          "15% weekly cashback",
+          "24/7 VIP support line",
+          "Custom deposit limits",
+          "Luxury gifts & rewards"
+        ]
+      },
+      {
+        "id": "v5",
+        "name": "Diamond",
+        "requirement": "1,000,000+ pts",
+        "perks": [
+          "20% weekly cashback",
+          "Personal VIP host",
+          "Bespoke bonuses",
+          "Exclusive events & invitations"
+        ]
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Claim Your Bonus?",
+    "body": "Create your account in minutes and your welcome bonus is waiting.",
+    "primaryLabel": "Join Now",
+    "secondaryLabel": "Sign In"
+  }
+}

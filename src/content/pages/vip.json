@@ -1,0 +1,168 @@
+{
+  "hero": {
+    "eyebrow": "Exclusive Membership",
+    "title": "The GoldBet VIP Club",
+    "subtitle": "Where high rollers are treated like royalty. Unlock elite perks, dedicated support, and rewards that grow with every wager."
+  },
+  "tiers": [
+    {
+      "id": "t1",
+      "name": "Bronze",
+      "points": "0 – 9,999",
+      "cashback": "5%",
+      "withdrawalLimit": "$5,000 / day",
+      "depositLimit": "Standard",
+      "support": "Standard support",
+      "manager": false,
+      "exclusiveGames": false,
+      "perks": [
+        "5% weekly cashback on net losses",
+        "Access to all standard promotions",
+        "Standard withdrawal limits",
+        "Email & live chat support"
+      ]
+    },
+    {
+      "id": "t2",
+      "name": "Silver",
+      "points": "10,000 – 49,999",
+      "cashback": "7%",
+      "withdrawalLimit": "$10,000 / day",
+      "depositLimit": "Enhanced",
+      "support": "Priority support",
+      "manager": false,
+      "exclusiveGames": false,
+      "perks": [
+        "7% weekly cashback on net losses",
+        "Priority live chat & email support",
+        "Monthly reload bonus",
+        "Birthday bonus credit",
+        "Enhanced withdrawal limits"
+      ]
+    },
+    {
+      "id": "t3",
+      "name": "Gold",
+      "points": "50,000 – 199,999",
+      "cashback": "10%",
+      "withdrawalLimit": "$25,000 / day",
+      "depositLimit": "High",
+      "support": "Dedicated support line",
+      "manager": true,
+      "exclusiveGames": true,
+      "perks": [
+        "10% weekly cashback on net losses",
+        "Dedicated account manager",
+        "Access to exclusive Gold tournaments",
+        "Higher withdrawal limits",
+        "Faster withdrawal processing",
+        "Exclusive game previews"
+      ]
+    },
+    {
+      "id": "t4",
+      "name": "Platinum",
+      "points": "200,000 – 999,999",
+      "cashback": "15%",
+      "withdrawalLimit": "$50,000 / day",
+      "depositLimit": "Custom",
+      "support": "24/7 VIP support line",
+      "manager": true,
+      "exclusiveGames": true,
+      "perks": [
+        "15% weekly cashback on net losses",
+        "Personal VIP account manager",
+        "Custom deposit & withdrawal limits",
+        "Exclusive Platinum-only tournaments",
+        "Luxury gifts & rewards",
+        "Invitations to private events"
+      ]
+    },
+    {
+      "id": "t5",
+      "name": "Diamond",
+      "points": "1,000,000+",
+      "cashback": "20%",
+      "withdrawalLimit": "Unlimited",
+      "depositLimit": "Unlimited",
+      "support": "Personal VIP host",
+      "manager": true,
+      "exclusiveGames": true,
+      "perks": [
+        "20% weekly cashback on net losses",
+        "Personal VIP host available 24/7",
+        "Bespoke bonuses tailored to you",
+        "Unlimited deposits & withdrawals",
+        "Exclusive Diamond events & invitations",
+        "Luxury real-world gifts & experiences"
+      ]
+    }
+  ],
+  "benefits": [
+    {
+      "id": "b1",
+      "icon": "percent",
+      "title": "Weekly Cashback",
+      "description": "Earn up to 20% cashback on net losses every week, paid directly to your account every Monday with no wagering requirements."
+    },
+    {
+      "id": "b2",
+      "icon": "user",
+      "title": "Dedicated Account Manager",
+      "description": "Gold tier and above receive a personal account manager available around the clock to handle requests, bonuses, and withdrawals."
+    },
+    {
+      "id": "b3",
+      "icon": "zap",
+      "title": "Exclusive Game Access",
+      "description": "VIP members unlock private high-limit tables, exclusive slot releases, and invitation-only live dealer rooms not available to standard players."
+    },
+    {
+      "id": "b4",
+      "icon": "arrow-up",
+      "title": "Higher Limits",
+      "description": "Enjoy elevated deposit and withdrawal limits that scale with your tier — up to unlimited for Diamond members."
+    },
+    {
+      "id": "b5",
+      "icon": "clock",
+      "title": "Priority Withdrawals",
+      "description": "VIP withdrawals are processed first. Gold and above receive same-day processing; Platinum and Diamond within hours."
+    },
+    {
+      "id": "b6",
+      "icon": "gift",
+      "title": "Luxury Rewards",
+      "description": "Platinum and Diamond members receive curated real-world gifts, travel experiences, and invitations to exclusive GoldBet events."
+    }
+  ],
+  "howItWorks": {
+    "heading": "How VIP Points Work",
+    "steps": [
+      {
+        "id": "h1",
+        "step": "1",
+        "title": "Wager & Earn",
+        "detail": "Earn 1 VIP point for every $10 wagered on slots, and 1 point per $20 on table games and live dealer."
+      },
+      {
+        "id": "h2",
+        "step": "2",
+        "title": "Tier Up",
+        "detail": "Points accumulate automatically. Once you hit a tier threshold, you're promoted instantly — no application needed."
+      },
+      {
+        "id": "h3",
+        "step": "3",
+        "title": "Claim Perks",
+        "detail": "Your cashback, limits, and perks update the moment you tier up. Contact your account manager to claim exclusive rewards."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Join the Club?",
+    "body": "Create your account and start earning VIP points from your very first wager.",
+    "primaryLabel": "Join Now",
+    "secondaryLabel": "Sign In to Check Status"
+  }
+}

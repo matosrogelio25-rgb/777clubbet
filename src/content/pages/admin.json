@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "Admin Panel — GoldBet Casino",
+    "description": "GoldBet Casino private admin panel. Manage players, transactions, game catalog, and site settings."
+  },
+  "header": {
+    "label": "Admin Panel",
+    "refresh": "Refresh"
+  },
+  "tabs": {
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "games": "Games",
+    "transactions": "Transactions",
+    "settings": "Settings"
+  },
+  "kpis": {
+    "totalPlayers": "Total Players",
+    "totalDeposited": "Total Deposited",
+    "totalWithdrawn": "Total Withdrawn",
+    "netRevenue": "Net Revenue",
+    "pendingTransactions": "Pending Transactions",
+    "pendingTransactionsSub": "Awaiting review",
+    "activeGames": "Active Games"
+  },
+  "dashboard": {
+    "recentHeading": "Recent Transactions",
+    "viewAll": "View all",
+    "empty": "No transactions yet"
+  },
+  "users": {
+    "noName": "No name",
+    "adminBadge": "Admin",
+    "empty": "No users yet"
+  },
+  "games": {
+    "active": "Active",
+    "disabled": "Disabled",
+    "empty": "No games"
+  },
+  "transactions": {
+    "empty": "No transactions yet"
+  },
+  "settings": {
+    "credentialsHeading": "Provider Credentials",
+    "demoMode": "Demo Mode",
+    "credentialsNote": "Add operator credentials via Settings → Secrets to enable real-money mode per provider.",
+    "siteHeading": "Site Configuration",
+    "siteName": "GoldBet Casino",
+    "minDeposit": "$20.00",
+    "minWithdrawal": "$20.00",
+    "depositMethods": "Cash App, USDT TRC-20",
+    "gameProviders": "PP, JILI, IGT, PG Soft",
+    "quickLinksHeading": "Quick Links"
+  },
+  "error": {
+    "heading": "Access Denied",
+    "backHome": "Back to Home"
+  },
+  "loading": "Loading admin panel…"
+}

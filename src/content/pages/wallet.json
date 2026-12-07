@@ -1,0 +1,45 @@
+{
+  "title": "My Wallet",
+  "tabs": {
+    "overview": "Overview",
+    "deposit": "Deposit",
+    "withdraw": "Withdraw"
+  },
+  "deposit": {
+    "heading": "Deposit Funds",
+    "minNote": "Minimum deposit: $20",
+    "cashappLabel": "Cash App",
+    "usdtLabel": "USDT (TRC-20)",
+    "amountPlaceholder": "Enter amount (min $20)",
+    "refPlaceholder": "Transaction ID / CashTag reference",
+    "submitLabel": "Submit Deposit",
+    "addressLabel": "Send to this address"
+  },
+  "withdraw": {
+    "heading": "Withdraw Funds",
+    "minNote": "Minimum withdrawal: $20",
+    "cashappLabel": "Cash App",
+    "usdtLabel": "USDT (TRC-20)",
+    "amountPlaceholder": "Enter amount (min $20)",
+    "addressPlaceholder": "Your Cash App tag or USDT address",
+    "submitLabel": "Request Withdrawal"
+  },
+  "history": {
+    "heading": "Transaction History",
+    "emptyLabel": "No transactions yet"
+  },
+  "TABS": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "deposit",
+      "label": "Deposit"
+    },
+    {
+      "id": "withdraw",
+      "label": "Withdraw"
+    }
+  ]
+}

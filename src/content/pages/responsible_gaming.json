@@ -1,0 +1,137 @@
+{
+  "hero": {
+    "eyebrow": "Player Safety",
+    "title": "Responsible Gaming",
+    "subtitle": "GoldBet is committed to providing a safe, fair, and enjoyable experience. We offer tools and resources to help you stay in control."
+  },
+  "commitment": {
+    "heading": "Our Commitment to You",
+    "body": [
+      {
+        "id": "p1",
+        "text": "At GoldBet, we believe gambling should always be a form of entertainment — never a way to make money or escape problems. We are committed to responsible gaming practices and provide every player with the tools they need to maintain healthy habits."
+      },
+      {
+        "id": "p2",
+        "text": "If you ever feel that gambling is negatively affecting your life, we encourage you to use the tools below or reach out to one of our support resources immediately."
+      }
+    ]
+  },
+  "tools": {
+    "heading": "Player Protection Tools",
+    "items": [
+      {
+        "id": "t1",
+        "icon": "clock",
+        "title": "Deposit Limits",
+        "description": "Set daily, weekly, or monthly deposit limits to control how much you fund your account. Limits take effect immediately and can only be increased after a 7-day cooling-off period."
+      },
+      {
+        "id": "t2",
+        "icon": "pause",
+        "title": "Session Time Limits",
+        "description": "Set a maximum session duration. You will receive a notification when your limit is reached and will be automatically logged out."
+      },
+      {
+        "id": "t3",
+        "icon": "eye-off",
+        "title": "Self-Exclusion",
+        "description": "Temporarily or permanently exclude yourself from GoldBet. During exclusion, your account is locked and you cannot create a new account."
+      },
+      {
+        "id": "t4",
+        "icon": "cool-down",
+        "title": "Cooling-Off Period",
+        "description": "Take a short break from gambling — 24 hours, 7 days, or 30 days. Your account is suspended for the chosen period."
+      },
+      {
+        "id": "t5",
+        "icon": "shield",
+        "title": "Reality Check",
+        "description": "Receive periodic reminders showing how long you have been playing and your net session result, helping you stay aware of time and spend."
+      },
+      {
+        "id": "t6",
+        "icon": "lock",
+        "title": "Account Closure",
+        "description": "You may permanently close your account at any time by contacting support. All balances will be returned to you before closure."
+      }
+    ]
+  },
+  "warning_signs": {
+    "heading": "Warning Signs of Problem Gambling",
+    "intro": "Gambling becomes a problem when it interferes with your finances, relationships, or mental health. Watch for these signs:",
+    "signs": [
+      {
+        "id": "s1",
+        "text": "Spending more money or time gambling than you can afford"
+      },
+      {
+        "id": "s2",
+        "text": "Chasing losses — betting more to try to win back what you lost"
+      },
+      {
+        "id": "s3",
+        "text": "Gambling to escape stress, anxiety, or depression"
+      },
+      {
+        "id": "s4",
+        "text": "Lying to friends or family about your gambling habits"
+      },
+      {
+        "id": "s5",
+        "text": "Neglecting work, school, or personal responsibilities"
+      },
+      {
+        "id": "s6",
+        "text": "Borrowing money or selling possessions to fund gambling"
+      },
+      {
+        "id": "s7",
+        "text": "Feeling restless or irritable when trying to stop"
+      }
+    ]
+  },
+  "resources": {
+    "heading": "Support & Resources",
+    "intro": "If you or someone you know needs help, these organizations provide free, confidential support:",
+    "items": [
+      {
+        "id": "r1",
+        "name": "National Problem Gambling Helpline",
+        "description": "24/7 confidential support by call or text",
+        "contact": "1-800-522-4700",
+        "url": "https://www.ncpgambling.org"
+      },
+      {
+        "id": "r2",
+        "name": "Gamblers Anonymous",
+        "description": "Peer support groups worldwide",
+        "contact": "Find a meeting near you",
+        "url": "https://www.gamblersanonymous.org"
+      },
+      {
+        "id": "r3",
+        "name": "BeGambleAware",
+        "description": "Free advice, information, and support",
+        "contact": "begambleaware.org",
+        "url": "https://www.begambleaware.org"
+      },
+      {
+        "id": "r4",
+        "name": "GamCare",
+        "description": "Free counselling and support services",
+        "contact": "gamcare.org.uk",
+        "url": "https://www.gamcare.org.uk"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Need to Set Limits Now?",
+    "body": "Log in to your account to access deposit limits, session controls, and self-exclusion options in your account settings.",
+    "primaryLabel": "Go to My Account",
+    "secondaryLabel": "Contact Support"
+  },
+  "minAge": "18",
+  "tagline": "Gambling is for entertainment only. Please play responsibly."
+}

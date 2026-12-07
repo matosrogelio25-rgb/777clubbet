@@ -1,0 +1,168 @@
+{
+  "pages/home/game-blackjack": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2245183984"
+  },
+  "pages/home/vip-lounge": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2167735457"
+  },
+  "pages/home/game-live-dealer": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2215897922"
+  },
+  "pages/home/game-slots": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2290997070"
+  },
+  "pages/home/game-poker": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2266823599"
+  },
+  "pages/home/game-roulette": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/991424420"
+  },
+  "pages/home/hero": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2227886181"
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/61891dc4-773e-4a62-b412-2888f1d80d19/session/69f437c2-a57e-47bb-b883-f186e1948542/horizontal-transparent-24bbc922-9c42-4579-92d0-3cdf9beee2e9/logo-logo.png",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/61891dc4-773e-4a62-b412-2888f1d80d19/session/69f437c2-a57e-47bb-b883-f186e1948542/horizontal-transparent-24bbc922-9c42-4579-92d0-3cdf9beee2e9/logo-logo.png"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/61891dc4-773e-4a62-b412-2888f1d80d19/session/f771cdd1-dea4-44b9-b03b-9e51a4f85e6c/favicon-transparent-6026d93d-87f6-4bd6-b7a4-df47255252ef/logo-logo.png",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/61891dc4-773e-4a62-b412-2888f1d80d19/session/f771cdd1-dea4-44b9-b03b-9e51a4f85e6c/favicon-transparent-6026d93d-87f6-4bd6-b7a4-df47255252ef/logo-logo.png"
+  },
+  "games/buffalo-king": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2202795495"
+  },
+  "games/wolf-gold": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2276399127"
+  },
+  "games/aztec-gems": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2268425456"
+  },
+  "games/big-bass-bonanza": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2069842743"
+  },
+  "games/sweet-bonanza": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1408502810"
+  },
+  "games/dragons-luck": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1345101496"
+  },
+  "games/gates-of-olympus": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1217232262"
+  },
+  "games/starlight-princess": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1856248187"
+  },
+  "games/lucky-neko": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1762620039"
+  },
+  "games/fortune-mouse": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2301877787"
+  },
+  "games/reel-king": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2228509033"
+  },
+  "games/golden-empire": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2260624340"
+  },
+  "games/crazy-monkey": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2196371399"
+  },
+  "games/super-ace": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1464788351"
+  },
+  "games/wheel-of-fortune": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2288756497"
+  },
+  "games/treasures-of-aztec": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2191978360"
+  },
+  "games/crazy-777": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2164244556"
+  },
+  "games/wolf-run": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2150731703"
+  },
+  "games/money-coming": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2151996587"
+  },
+  "games/siberian-storm": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/485288992"
+  },
+  "games/mahjong-ways": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2258964134"
+  },
+  "games/devil-fire": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1253507850"
+  },
+  "games/wild-bandito": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2294779665"
+  },
+  "games/da-vinci-diamonds": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2285503505"
+  },
+  "games/fortune-gems": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1458730245"
+  },
+  "games/cleopatra": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1200466061"
+  },
+  "games/dragon-tiger-luck": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/947171798"
+  },
+  "games/live-poker": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2258783952"
+  },
+  "games/live-blackjack": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1959987364"
+  },
+  "games/live-roulette": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1423010755"
+  },
+  "games/live-baccarat": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2211954147"
+  },
+  "reference/game-tile-design": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/reference-game-tile-design-396a4f6d.png"
+  }
+}

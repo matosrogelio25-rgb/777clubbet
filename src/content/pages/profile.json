@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "My Profile — GoldBet Casino",
+    "description": "Manage your GoldBet Casino player profile, view balance, transaction history, and account settings."
+  },
+  "tabs": {
+    "overview": "Overview",
+    "history": "History",
+    "settings": "Settings"
+  },
+  "stats": {
+    "balance": "Balance",
+    "deposits": "Deposits",
+    "referrals": "Referrals"
+  },
+  "playerInfo": {
+    "heading": "Player Info",
+    "playerId": "Player ID",
+    "email": "Email",
+    "memberSince": "Member Since",
+    "status": "Status",
+    "statusValue": "Bronze"
+  },
+  "quickActions": {
+    "wallet": "Wallet",
+    "referrals": "Referrals",
+    "vip": "VIP Club",
+    "promos": "Promos"
+  },
+  "referralCard": {
+    "label": "Your Referral Code"
+  },
+  "history": {
+    "heading": "Transaction History",
+    "totalDeposited": "Total Deposited",
+    "totalWithdrawn": "Total Withdrawn",
+    "empty": "No transactions yet",
+    "emptyLink": "Make your first deposit →"
+  },
+  "settings": {
+    "accountHeading": "Account Settings",
+    "displayName": "Display Name",
+    "displayNameSub": "Not set",
+    "emailLabel": "Email Address",
+    "emailStatus": "Verified",
+    "changePassword": "Change Password",
+    "changePasswordSub": "Update your login password",
+    "comingSoon": "Coming soon",
+    "prefsHeading": "Preferences",
+    "notifications": "Notifications",
+    "notificationsSub": "Bonus & promo alerts",
+    "responsibleGaming": "Responsible Gaming",
+    "responsibleGamingSub": "Limits, self-exclusion & tools",
+    "signOut": "Sign Out"
+  }
+}

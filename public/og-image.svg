@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a14;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1508;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c9a84c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8820c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#gold)"/>
+  <rect x="0" y="626" width="1200" height="4" fill="url(#gold)"/>
+  <text x="600" y="260" font-family="Georgia, serif" font-size="96" font-weight="bold" fill="url(#gold)" text-anchor="middle">GoldBet</text>
+  <text x="600" y="340" font-family="Georgia, serif" font-size="48" fill="#c9a84c" text-anchor="middle" opacity="0.9">CASINO</text>
+  <text x="600" y="420" font-family="Arial, sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" opacity="0.7">Play Top Slots · Live Dealer · 100% Welcome Bonus</text>
+  <text x="600" y="480" font-family="Arial, sans-serif" font-size="22" fill="#c9a84c" text-anchor="middle" opacity="0.6">777clubbet.win</text>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "demoLabel": "DEMO",
+  "realLabel": "REAL",
+  "loadingText": "Loading game…",
+  "errorHeading": "Could not launch game",
+  "tryAgainLabel": "Try Again",
+  "backLabel": "Back to Games",
+  "demoBarHeading": "Playing in Demo Mode",
+  "demoBarSub": "Register to play for real money",
+  "playRealLabel": "Play Real"
+}

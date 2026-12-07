@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "eyebrow": "Welcome Bonus",
+    "title": "100% up to",
+    "highlight": "$1,000",
+    "subtitle": "+ 200 Free Spins on first deposit",
+    "cta": "Claim Bonus"
+  },
+  "stats": [
+    {
+      "id": "s1",
+      "value": "500+",
+      "label": "Games"
+    },
+    {
+      "id": "s2",
+      "value": "$2M+",
+      "label": "Daily Jackpots"
+    },
+    {
+      "id": "s3",
+      "value": "150K+",
+      "label": "Players"
+    },
+    {
+      "id": "s4",
+      "value": "100%",
+      "label": "Welcome Bonus"
+    }
+  ],
+  "promoCard": {
+    "eyebrow": "VIP Cashback",
+    "title": "Up to 20% Weekly",
+    "subtitle": "Exclusive for VIP members"
+  },
+  "vipCard": {
+    "eyebrow": "VIP Club",
+    "title": "Bronze → Diamond",
+    "subtitle": "Exclusive rewards & cashback"
+  },
+  "hotGamesLabel": "Hot Games",
+  "liveCasinoLabel": "Live Casino",
+  "seeAllLabel": "See All"
+}
