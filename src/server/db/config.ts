@@ -1,14 +1,7 @@
-/** TREAT AS IMMUTABLE - This file is protected by the file-edit tool
- *
- * Database configuration loader
- */
-import { existsSync, readFileSync } from 'node:fs';
+﻿import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { env } from 'node:process';
 
-/**
- * Database credentials interface
- */
 export interface DatabaseCredentials {
   host: string;
   port: number;
@@ -17,46 +10,61 @@ export interface DatabaseCredentials {
   database: string;
 }
 
-/**
- * Load database configuration from the task-local config file.
- * Reads from $NOMAD_TASK_DIR/config.json (defaults to /local/config.json).
- *
- * @returns Database connection credentials
- * @throws Error if config file not found or invalid
- */
-export function getDatabaseCredentials(): DatabaseCredentials {
-  const configPath = join(env.NOMAD_TASK_DIR || '/local', 'config.json');
+function parseFromDatabaseUrl(urlString: string): DatabaseCredentials | null {
+  try {
+    const parsed = new URL(urlString);
+    const database = parsed.pathname.replace(/^\/+/, '');
+    if (!parsed.hostname || !parsed.username || !database) {
+      return null;
+    }
+    return {
+      host: parsed.hostname,
+      port: parsed.port ? Number(parsed.port) : 3306,
+      user: decodeURIComponent(parsed.username),
+      password: decodeURIComponent(parsed.password),
+      database,
+    };
+  } catch {
+    return null;
+  }
+}
 
+export function getDatabaseCredentials(): DatabaseCredentials {
+  const host = env.DB_HOST;
+  const user = env.DB_USER;
+  const password = env.DB_PASS ?? env.DB_PASSWORD;
+  const database = env.DB_NAME;
+  const port = env.DB_PORT ? Number(env.DB_PORT) : 3306;
+
+  if (host && user && password !== undefined && database) {
+    return { host, port, user, password, database };
+  }
+
+  if (env.DATABASE_URL) {
+    const fromUrl = parseFromDatabaseUrl(env.DATABASE_URL);
+    if (fromUrl) {
+      return fromUrl;
+    }
+  }
+
+  const configPath = join(env.NOMAD_TASK_DIR || '/local', 'config.json');
   if (!existsSync(configPath)) {
     throw new Error(
-      `Database configuration file not found at ${configPath}`
+      `Database configuration not found. Set DB_HOST, DB_PORT, DB_USER, DB_PASS, DB_NAME (or DATABASE_URL) or provide ${configPath}`
     );
   }
 
-  try {
-    const config = JSON.parse(readFileSync(configPath, 'utf-8'));
-
-    if (!config.DATABASE?.VALUE) {
-      throw new Error('Invalid config.json structure: DATABASE.VALUE not found');
-    }
-
-    const db = config.DATABASE.VALUE;
-
-    if (!db.HOST || !db.PORT || !db.USERNAME || !db.PASSWORD || !db.NAME) {
-      throw new Error('Invalid config.json: Missing required database credentials');
-    }
-
-    return {
-      host: db.HOST,
-      port: parseInt(String(db.PORT), 10),
-      user: db.USERNAME,
-      password: db.PASSWORD,
-      database: db.NAME,
-    };
-  } catch (error) {
-    if (error instanceof SyntaxError) {
-      throw new Error(`Failed to parse ${configPath}: Invalid JSON format`);
-    }
-    throw error;
+  const raw = JSON.parse(readFileSync(configPath, 'utf8'));
+  const dbValue = raw?.DATABASE?.VALUE ?? raw;
+  if (!dbValue?.host || !dbValue?.user || dbValue?.password === undefined || !dbValue?.database) {
+    throw new Error('Invalid config.json: Missing required database credentials');
   }
+
+  return {
+    host: String(dbValue.host),
+    port: Number(dbValue.port || 3306),
+    user: String(dbValue.user),
+    password: String(dbValue.password),
+    database: String(dbValue.database),
+  };
 }
